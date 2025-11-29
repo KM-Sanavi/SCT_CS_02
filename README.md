@@ -14,7 +14,8 @@ This process scrambles the image during encryption and restores it during decryp
 - Encrypt images using:
   - XOR encryption  
   - RGB value shifting  
-  - Pixel swapping  
+  - Pixel swapping
+  - visual studio code  
 - Decrypt the encrypted image back to original  
 - Beginner-friendly Python code  
 - Uses **Pillow (PIL)** library
